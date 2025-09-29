@@ -1,0 +1,19 @@
+{
+  "Version": 1,
+  "Hash": "ekFQxk9IRf3cgd84G+XxYBWo4/OkBc7UpZREG2DYTAM=",
+  "Source": "Api  Atividade",
+  "BasePath": "_content/Api  Atividade",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [
+    {
+      "Name": "Api  Atividade\\wwwroot",
+      "Source": "Api  Atividade",
+      "ContentRoot": "C:\\Users\\365662624\\Documents\\Api  Atividade\\wwwroot\\",
+      "BasePath": "_content/Api  Atividade",
+      "Pattern": "**"
+    }
+  ],
+  "Assets": []
+}
